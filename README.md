@@ -11,8 +11,6 @@ Admin loader, PUBG, INSERT, F5. Windows 10/11, Steam.
 
 ## Troubleshooting
 
-## Troubleshooting
-
 **No overlay.** Use borderless or windowed fullscreen, exclusive mode hides every overlay.
 
 **Menu does not open.** Elevate the loader, INSERT is ignored otherwise.
@@ -25,19 +23,13 @@ Admin loader, PUBG, INSERT, F5. Windows 10/11, Steam.
 
 ## Notes
 
-## Notes
-
 - keep loader and config.json together
 - close other overlays before attaching
 - first launch after a patch is slower while offsets load
 
 ## Architecture
 
-## Architecture
-
 The loader stays outside the client, reads through a handle and paints its own overlay. Nothing is injected, so a game crash never takes the tool with it.
-
-## FAQ
 
 ## FAQ
 
@@ -51,8 +43,6 @@ The loader stays outside the client, reads through a handle and paints its own o
 
 ## Aim tuning
 
-## Aim tuning
-
 | Parameter | Default | Range | Meaning |
 | --- | --- | --- | --- |
 | fov | 7 | 1-28 | reaction radius |
@@ -61,8 +51,6 @@ The loader stays outside the client, reads through a handle and paints its own o
 | visible | on | on/off | ignore cover |
 
 Start at defaults, change one value at a time and play a match between changes.
-
-## Compatibility
 
 ## Compatibility
 
